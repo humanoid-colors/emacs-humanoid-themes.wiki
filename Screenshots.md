@@ -1,5 +1,3 @@
-# Screenshots
-
 ## org-mode
 
 [![org-mode Humanoid light](assets/screenshots/org-mode-humanoid-light.png)](assets/screenshots/org-mode-humanoid-light.png)
